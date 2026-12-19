@@ -2,7 +2,7 @@
     "gluon": {
         "repository": "freifunk-gluon/gluon",
         "branch": "main",
-        "commit": "0dcc74565747201529a7f412c03a9a4f389d0a98"
+        "commit": "00e96ac262445824179733c2ccd4ddd051b4b874"
     },
     "container": {
         "version": "main"
